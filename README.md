@@ -1,0 +1,2 @@
+# godxdarwat
+Scrip teemux
